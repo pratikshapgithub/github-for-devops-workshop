@@ -1,0 +1,10 @@
+376  git remote set-url origin @github.com/pratikshapgithub/github-for-devops-workshop.git
+  377  git remote -v
+  378  git push origin master
+  379  git remote set-url origin https://@github.com/pratikshapgithub/github-for-devops-workshop.git
+  380  clear
+  381  git remote -v
+  382  git push origin master
+  383  cleare
+  384  clear
+  385  history
