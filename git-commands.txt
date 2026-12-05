@@ -8,3 +8,5 @@
   383  cleare
   384  clear
   385  history
+
+added some changes
